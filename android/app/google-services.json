@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "931358580649",
+    "project_id": "canteenapp-2c13c",
+    "storage_bucket": "canteenapp-2c13c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:931358580649:android:e19330cb021445280deeb8",
+        "android_client_info": {
+          "package_name": "com.example.canteen_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "931358580649-96313ng85lot45oaiq68gb2qcbb79f1k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.canteen_app",
+            "certificate_hash": "e7e746271a59aa07864d0ba4e7383b4045dae24c"
+          }
+        },
+        {
+          "client_id": "931358580649-nmb93bqsjveuta8qrkmtr07leukplns5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALoCe7fzpyWCfCRmksxSXx-TZ3Hc664jc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "931358580649-nmb93bqsjveuta8qrkmtr07leukplns5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "931358580649-khkbaphqbv27kdeu5rccju2assmhrv27.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.canteenApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
